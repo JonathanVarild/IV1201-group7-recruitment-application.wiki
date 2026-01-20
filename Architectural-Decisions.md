@@ -1,3 +1,7 @@
+## Communication
+* The Discord group will be our main channel for communication.
+* Everyone shares their phone number for emergency use.
+
 ## Frameworks & Tech
 * NextJS with Typescript.
 * Tailwind CSS and ShadCN/UI for styling.
@@ -84,3 +88,5 @@
 * [20/01/2026] Application will be mainly SSR, and occasionally CSR.
 * [20/01/2026] Defined initial layers architecture.
 * [20/01/2026] All database interactions should make use of transactions.
+* [20/01/2026] The Discord group will be our main channel for communication.
+* [20/01/2026] Everyone shares their phone number for emergency use.
