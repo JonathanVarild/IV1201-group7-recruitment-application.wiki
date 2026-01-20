@@ -1,10 +1,8 @@
-# Architectural Decisions
-
 ## Frameworks & Tech
 * NextJS with Typescript.
 * Tailwind CSS and ShadCN/UI for styling.
-* Vitest for testing
-* Prettier
+* Vitest for testing.
+* Prettier.
 * Zod for DTOs and data validation.
 
 ## Information & Management
@@ -33,6 +31,28 @@
 * Refrain from exceeding 180 characters on a single line.
 * Always use the appropriate HTTP request methods.
 
+## Misc
+* Architecture will be monolithic.
+* Application will be mainly SSR, and occasionally CSR.
+
+## Layers
+* Presentation layer
+    * ReactJS/NextJS
+    * Shows UI
+    * Client-side data validation
+    * Calling APIs
+    * Error messages
+* Application / Controller layer
+    * NextJS
+    * Route handlers
+    * Request parsing
+    * Data validation
+    * Logging
+* Domain / Business layer
+    * App logic
+* Persistence / Integration layer
+    * PostgreSQL
+
 # History
 * [20/01/2026] Github Repository will be used for version control and collaboration
 * [20/01/2026] Github Wiki will be used to track formal decisions and to keep track of documentation.
@@ -59,3 +79,6 @@
 * [20/01/2026] Always use the appropriate HTTP request methods.
 * [20/01/2026] Prettier will be used for linting.
 * [20/01/2026] Zod will be used for DTOs and data validation.
+* [20/01/2026] Architecture will be monolithic.
+* [20/01/2026] Application will be mainly SSR, and occasionally CSR.
+* [20/01/2026] Defined initial layers architecture.
