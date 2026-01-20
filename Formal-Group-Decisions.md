@@ -1,7 +1,15 @@
+# Group Dynamics 
+
+## Decision-making
+* Everyone has the right to make their voice heard.
+* All decisions will be made with democratic voting.
+
 ## Communication
 * The Discord group will be our main channel for communication.
 * Everyone shares their phone number for emergency use.
 * The group works together in-person at least once a week, if possible.
+
+# Architectural Decisions
 
 ## Frameworks & Tech
 * NextJS with Typescript.
@@ -92,3 +100,5 @@
 * [20/01/2026] The Discord group will be our main channel for communication.
 * [20/01/2026] Everyone shares their phone number for emergency use.
 * [20/01/2026] The group works together in-person at least once a week, if possible.
+* [20/01/2026] Everyone has the right to make their voice heard.
+* [20/01/2026] All decisions will be made with democratic voting.
