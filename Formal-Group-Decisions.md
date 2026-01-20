@@ -68,37 +68,37 @@
     * PostgreSQL
 
 # History
-* [20/01/2026] Github Repository will be used for version control and collaboration
-* [20/01/2026] Github Wiki will be used to track formal decisions and to keep track of documentation.
-* [20/01/2026] Github Projects will be used for backlog management.
-* [20/01/2026] Github Actions will be used for CI/CD.
-* [20/01/2026] Framework is decided to be NextJS using Typescript.
-* [20/01/2026] Tailwind CSS and ShadCN/UI will be used for frontend styling.
-* [20/01/2026] Vitest will be used for testing.
-* [20/01/2026] All changes to default branch has to be made through pull requests with someone else's approval.
-* [20/01/2026] PascalCase for components, classes, and files.
-* [20/01/2026] Kebab-case for non-component files.
-* [20/01/2026] All files should be located in their corresponding folder.
-* [20/01/2026] Unit tests should be written extensively for front-end, back-end, and its corresponding layers.
-* [20/01/2026] Always destructure props in function signatures.
-* [20/01/2026] Always use informative naming of variables, files, etc.
-* [20/01/2026] Avoid using pure CSS in favor of Tailwind CSS unless necessary.
-* [20/01/2026] Always use the `clsx` function for merging style classes.
-* [20/01/2026] Always use Image, Link, etc, when necessary.
-* [20/01/2026] Refrain from using generic data types such as `any`.
-* [20/01/2026] Always use LF line endings and not CRLF.
-* [20/01/2026] Format all code before pushing.
-* [20/01/2026] Refrain from exceeding 180 characters on a single line.
-* [20/01/2026] CI/CD will handle unit testing, deployment, and linting.
-* [20/01/2026] Always use the appropriate HTTP request methods.
-* [20/01/2026] Prettier will be used for linting.
-* [20/01/2026] Zod will be used for DTOs and data validation.
-* [20/01/2026] Architecture will be monolithic.
-* [20/01/2026] Application will be mainly SSR, and occasionally CSR.
-* [20/01/2026] Defined initial layers architecture.
-* [20/01/2026] All database interactions should make use of transactions.
-* [20/01/2026] The Discord group will be our main channel for communication.
-* [20/01/2026] Everyone shares their phone number for emergency use.
-* [20/01/2026] The group works together in-person at least once a week, if possible.
-* [20/01/2026] Everyone has the right to make their voice heard.
-* [20/01/2026] All decisions will be made with democratic voting.
+* [2026-01-20] The Discord group will be our main channel for communication.
+* [2026-01-20] Everyone shares their phone number for emergency use.
+* [2026-01-20] The group works together in-person at least once a week, if possible.
+* [2026-01-20] Everyone has the right to make their voice heard.
+* [2026-01-20] All decisions will be made with democratic voting.
+* [2026-01-20] Github Repository will be used for version control and collaboration
+* [2026-01-20] Github Wiki will be used to track formal decisions and to keep track of documentation.
+* [2026-01-20] Github Projects will be used for backlog management.
+* [2026-01-20] Github Actions will be used for CI/CD.
+* [2026-01-20] Framework is decided to be NextJS using Typescript.
+* [2026-01-20] Tailwind CSS and ShadCN/UI will be used for frontend styling.
+* [2026-01-20] Vitest will be used for testing.
+* [2026-01-20] All changes to default branch has to be made through pull requests with someone else's approval.
+* [2026-01-20] PascalCase for components, classes, and files.
+* [2026-01-20] Kebab-case for non-component files.
+* [2026-01-20] All files should be located in their corresponding folder.
+* [2026-01-20] Unit tests should be written extensively for front-end, back-end, and its corresponding layers.
+* [2026-01-20] Always destructure props in function signatures.
+* [2026-01-20] Always use informative naming of variables, files, etc.
+* [2026-01-20] Avoid using pure CSS in favor of Tailwind CSS unless necessary.
+* [2026-01-20] Always use the `clsx` function for merging style classes.
+* [2026-01-20] Always use Image, Link, etc, when necessary.
+* [2026-01-20] Refrain from using generic data types such as `any`.
+* [2026-01-20] Always use LF line endings and not CRLF.
+* [2026-01-20] Format all code before pushing.
+* [2026-01-20] Refrain from exceeding 180 characters on a single line.
+* [2026-01-20] CI/CD will handle unit testing, deployment, and linting.
+* [2026-01-20] Always use the appropriate HTTP request methods.
+* [2026-01-20] Prettier will be used for linting.
+* [2026-01-20] Zod will be used for DTOs and data validation.
+* [2026-01-20] Architecture will be monolithic.
+* [2026-01-20] Application will be mainly SSR, and occasionally CSR.
+* [2026-01-20] Defined initial layers architecture.
+* [2026-01-20] All database interactions should make use of transactions.
