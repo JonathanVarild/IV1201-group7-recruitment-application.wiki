@@ -4,6 +4,7 @@
 * NextJS with Typescript.
 * Tailwind CSS and ShadCN/UI for styling.
 * Vitest for testing
+* Prettier
 
 ## Information & Management
 * Github Repository for version control and collaboration.
@@ -11,6 +12,25 @@
 * Github Wiki for formal decisions and documentation.
 * Github Projects for backlog management.
 * Github Actions for CI/CD.
+    * Unit testing
+    * Deployment
+    * Linting
+
+## Implementation Guidelines 
+* PascalCase for components, classes, and files.
+* Kebab-case for non-component files.
+* All files should be located in their corresponding folder.
+* Unit tests should be written extensively for front-end, back-end, and its corresponding layers.
+* Always destructure props in function signatures.
+* Always use informative naming of variables, files, etc.
+* Avoid using pure CSS in favor of Tailwind CSS unless necessary.
+* Always use the `clsx` function for merging style classes.
+* Always use Image, Link, etc, when necessary.
+* Refrain from using generic data types such as `any`.
+* Always use LF line endings and not CRLF.
+* Format all code before pushing.
+* Refrain from exceeding 180 characters on a single line.
+* Always use the appropriate HTTP request methods.
 
 
 # History
@@ -22,7 +42,19 @@
 * [20/01/2026] Tailwind CSS and ShadCN/UI will be used for frontend styling.
 * [20/01/2026] Vitest will be used for testing.
 * [20/01/2026] All changes to default branch has to be made through pull requests with someone else's approval.
-* [20/01/2026] 
-* [20/01/2026] 
-* [20/01/2026] 
-* [20/01/2026] 
+* [20/01/2026] PascalCase for components, classes, and files.
+* [20/01/2026] Kebab-case for non-component files.
+* [20/01/2026] All files should be located in their corresponding folder.
+* [20/01/2026] Unit tests should be written extensively for front-end, back-end, and its corresponding layers.
+* [20/01/2026] Always destructure props in function signatures.
+* [20/01/2026] Always use informative naming of variables, files, etc.
+* [20/01/2026] Avoid using pure CSS in favor of Tailwind CSS unless necessary.
+* [20/01/2026] Always use the `clsx` function for merging style classes.
+* [20/01/2026] Always use Image, Link, etc, when necessary.
+* [20/01/2026] Refrain from using generic data types such as `any`.
+* [20/01/2026] Always use LF line endings and not CRLF.
+* [20/01/2026] Format all code before pushing.
+* [20/01/2026] Refrain from exceeding 180 characters on a single line.
+* [20/01/2026] CI/CD will handle unit testing, deployment, and linting.
+* [20/01/2026] Always use the appropriate HTTP request methods.
+* [20/01/2026] Prettier will be used for linting.
