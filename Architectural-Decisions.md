@@ -5,6 +5,7 @@
 * Tailwind CSS and ShadCN/UI for styling.
 * Vitest for testing
 * Prettier
+* Zod for DTOs and data validation.
 
 ## Information & Management
 * Github Repository for version control and collaboration.
@@ -32,7 +33,6 @@
 * Refrain from exceeding 180 characters on a single line.
 * Always use the appropriate HTTP request methods.
 
-
 # History
 * [20/01/2026] Github Repository will be used for version control and collaboration
 * [20/01/2026] Github Wiki will be used to track formal decisions and to keep track of documentation.
@@ -58,3 +58,4 @@
 * [20/01/2026] CI/CD will handle unit testing, deployment, and linting.
 * [20/01/2026] Always use the appropriate HTTP request methods.
 * [20/01/2026] Prettier will be used for linting.
+* [20/01/2026] Zod will be used for DTOs and data validation.
