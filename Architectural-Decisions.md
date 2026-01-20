@@ -30,6 +30,7 @@
 * Format all code before pushing.
 * Refrain from exceeding 180 characters on a single line.
 * Always use the appropriate HTTP request methods.
+* All database interactions should make use of transactions.
 
 ## Misc
 * Architecture will be monolithic.
@@ -82,3 +83,4 @@
 * [20/01/2026] Architecture will be monolithic.
 * [20/01/2026] Application will be mainly SSR, and occasionally CSR.
 * [20/01/2026] Defined initial layers architecture.
+* [20/01/2026] All database interactions should make use of transactions.
