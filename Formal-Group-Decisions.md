@@ -17,6 +17,10 @@
 * Vitest for testing.
 * Prettier.
 * Zod for DTOs and data validation.
+* Argon2id & Auth.JS for authentication/authorization
+* Sentry for statistics and error logging.
+* Next-intl for internationalization/localization.
+* Playwright for acceptance testing.
 
 ## Information & Management
 * Github Repository for version control and collaboration.
@@ -44,6 +48,8 @@
 * Refrain from exceeding 180 characters on a single line.
 * Always use the appropriate HTTP request methods.
 * All database interactions should make use of transactions.
+* All public definitions should be documented using TSDoc.
+* All requests, errors, logs from frameworks, and other important information for traceability must be logged in a SQL database or similar.
 
 ## Misc
 * Architecture will be monolithic.
@@ -102,3 +108,9 @@
 * [2026-01-20] Application will be mainly SSR, and occasionally CSR.
 * [2026-01-20] Defined initial layers architecture.
 * [2026-01-20] All database interactions should make use of transactions.
+* [2026-01-23] Argon2id & Auth.JS should be used for authentication/authorization.
+* [2026-01-23] All public definitions should be documented using TSDoc.
+* [2026-01-23] All requests, errors, logs from frameworks, and other important information for traceability must be logged in a SQL database or similar.
+* [2026-01-23] Sentry will be used for statistics and error logging.
+* [2026-01-23] Next-intl will be used for internationalization/localization.
+* [2026-01-23] Playwright will be used for acceptance testing.
