@@ -50,6 +50,7 @@
 * All database interactions should make use of transactions.
 * All public definitions should be documented using TSDoc.
 * All requests, errors, logs from frameworks, and other important information for traceability must be logged in a SQL database or similar.
+* All back-end requests should have minimum logic, which should be abstracted into a service layer.
 
 ## Misc
 * Architecture will be monolithic.
@@ -68,8 +69,10 @@
     * Request parsing
     * Data validation
     * Logging
+    * Calls services
 * Domain / Business layer
     * App logic
+    * Database queries
 * Persistence / Integration layer
     * PostgreSQL
 
@@ -114,3 +117,5 @@
 * [2026-01-23] Sentry will be used for statistics and error logging.
 * [2026-01-23] Next-intl will be used for internationalization/localization.
 * [2026-01-23] Playwright will be used for acceptance testing.
+* [2026-01-23] All back-end requests should have minimum logic, which should be abstracted into a service layer.
+* [2026-01-23] Updated layers architecture to include back-end services.
