@@ -51,10 +51,11 @@
 * All public definitions should be documented using TSDoc.
 * All requests, errors, logs from frameworks, and other important information for traceability must be logged in a SQL database or similar.
 * All back-end requests should have minimum logic, which should be abstracted into a service layer.
+* All communication with back-end should be made with API:s that can be reused later for a mobile app.
 
 ## Misc
 * Architecture will be monolithic.
-* Application will be mainly SSR, and occasionally CSR.
+* Application will be mainly CSR, and occasionally SSR.
 
 ## Layers
 * Presentation layer
@@ -119,3 +120,5 @@
 * [2026-01-23] Playwright will be used for acceptance testing.
 * [2026-01-23] All back-end requests should have minimum logic, which should be abstracted into a service layer.
 * [2026-01-23] Updated layers architecture to include back-end services.
+* [2026-01-23] Changed to application will be mainly CSR, and occasionally SSR.
+* [2026-01-23] All communication with back-end should be made with API:s that can be reused later for a mobile app.
