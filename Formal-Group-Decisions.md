@@ -53,6 +53,8 @@
 * All requests, errors, logs from frameworks, and other important information for traceability must be logged in a SQL database or similar.
 * All back-end requests should have minimum logic, which should be abstracted into a service layer.
 * All communication with back-end should be made with API:s that can be reused later for a mobile app.
+* Front-end tasks are not considered complete until relevant acceptance tests are implemented.
+* Back-end and front-end tasks are not considered complete until relevant unit tests are implemented.
 
 ## Misc
 * Architecture will be monolithic.
@@ -124,3 +126,5 @@
 * [2026-01-23] Changed to application will be mainly CSR, and occasionally SSR.
 * [2026-01-23] All communication with back-end should be made with API:s that can be reused later for a mobile app.
 * [2026-01-28] Supabase is chosen for off-site hosting of our PostgreSQL database.
+* [2026-01-28] Front-end tasks are not considered complete until relevant acceptance tests are implemented.
+* [2026-01-28] Back-end and front-end tasks are not considered complete until relevant unit tests are implemented.
