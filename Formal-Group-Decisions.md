@@ -21,6 +21,7 @@
 * Sentry for statistics and error logging.
 * Next-intl for internationalization/localization.
 * Playwright for acceptance testing.
+* PostgreSQL hosted on Supabase for persistence.
 
 ## Information & Management
 * Github Repository for version control and collaboration.
@@ -75,7 +76,7 @@
     * App logic
     * Database queries
 * Persistence / Integration layer
-    * PostgreSQL
+    * PostgreSQL hosted on Supabase.
 
 # History
 * [2026-01-20] The Discord group will be our main channel for communication.
@@ -122,3 +123,4 @@
 * [2026-01-23] Updated layers architecture to include back-end services.
 * [2026-01-23] Changed to application will be mainly CSR, and occasionally SSR.
 * [2026-01-23] All communication with back-end should be made with API:s that can be reused later for a mobile app.
+* [2026-01-28] Supabase is chosen for off-site hosting of our PostgreSQL database.
