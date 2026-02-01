@@ -17,7 +17,7 @@
 * Vitest for testing.
 * Prettier.
 * Zod for DTOs and data validation.
-* Argon2id & Auth.JS for authentication/authorization
+* Scrypt & Better Auth for authentication/authorization
 * Sentry for statistics and error logging.
 * Next-intl for internationalization/localization.
 * Playwright for acceptance testing.
@@ -128,3 +128,4 @@
 * [2026-01-28] Supabase is chosen for off-site hosting of our PostgreSQL database.
 * [2026-01-28] Front-end tasks are not considered complete until relevant acceptance tests are implemented.
 * [2026-01-28] Back-end and front-end tasks are not considered complete until relevant unit tests are implemented.
+* [2026-02-01] Changed authentication/authorization library to Better Auth and scrypt.
