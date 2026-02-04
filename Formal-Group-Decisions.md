@@ -17,11 +17,50 @@
 * Vitest for testing.
 * Prettier.
 * Zod for DTOs and data validation.
-* Scrypt & Better Auth for authentication/authorization
+* Bcrypt for authentication/authorization
 * Sentry for statistics and error logging.
 * Next-intl for internationalization/localization.
 * Playwright for acceptance testing.
 * PostgreSQL hosted on Supabase for persistence.
+
+## Project Folder Structure
+```
+.
+├── app
+│   ├── [locale]
+│   │   ├── All pages.
+│   └── api
+│       └── All API endpoints.
+├── components
+│   ├── Global components like Footer, Header, etc.
+│   └── ui
+│       └── Installed ShadCN/UI Components.
+├── i18n
+│   └── Internationalization setup.
+├── lib
+│   ├── errors
+│   │   └── Custom error classes.
+│   ├── schemas
+│   │   └── Custom DTOs.
+│   ├── types
+│   │   └── Custom TypeScript types.
+│   └── Custom helper functions, etc.
+├── messages
+│   └── Translation files.
+├── server
+│   └── services
+│       └── Services for API endpoints.
+└── tests
+    ├── acceptance-tests
+    │   └── Playwright UI tests.
+    └── units
+        └── Vitest unit tests.
+```
+
+## Database Structure
+<img src="https://github.com/user-attachments/assets/6dd23c41-3f0c-4d00-a130-a443b0e5f383" width="100%" />
+
+
 
 ## Information & Management
 * Github Repository for version control and collaboration.
@@ -34,8 +73,8 @@
     * Linting
 
 ## Implementation Guidelines 
-* PascalCase for components, classes, and files.
-* Kebab-case for non-component files.
+* PascalCase for components and its files.
+* CamelCase for other files.
 * All files should be located in their corresponding folder.
 * Unit tests should be written extensively for front-end, back-end, and its corresponding layers.
 * Always destructure props in function signatures.
@@ -55,6 +94,7 @@
 * All communication with back-end should be made with API:s that can be reused later for a mobile app.
 * Front-end tasks are not considered complete until relevant acceptance tests are implemented.
 * Back-end and front-end tasks are not considered complete until relevant unit tests are implemented.
+* Custom error classes, data types, DTOs, and translations should be implemented where appropriate.
 
 ## Misc
 * Architecture will be monolithic.
@@ -129,3 +169,8 @@
 * [2026-01-28] Front-end tasks are not considered complete until relevant acceptance tests are implemented.
 * [2026-01-28] Back-end and front-end tasks are not considered complete until relevant unit tests are implemented.
 * [2026-02-01] Changed authentication/authorization library to Better Auth and scrypt.
+* [2026-02-04] Changed authentication/authorization implementation to BCrypt.
+* [2026-02-04] Defined initial project folder structure.
+* [2026-02-04] Updated guidelines for when to use CamelCase and PascalCase.
+* [2026-02-04] Custom error classes, data types, DTOs, and translations should be implemented where appropriate.
+* [2026-02-04] Officially defined database structure.
