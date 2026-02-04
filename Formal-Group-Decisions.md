@@ -21,7 +21,7 @@
 * Sentry for statistics and error logging.
 * Next-intl for internationalization/localization.
 * Playwright for acceptance testing.
-* PostgreSQL hosted on Supabase for persistence.
+* PostgreSQL hosted on Neon for persistence.
 
 ## Project Folder Structure
 ```
@@ -118,7 +118,7 @@
     * App logic
     * Database queries
 * Persistence / Integration layer
-    * PostgreSQL hosted on Supabase.
+    * PostgreSQL hosted on Neon.
 
 # History
 * [2026-01-20] The Discord group will be our main channel for communication.
@@ -174,3 +174,4 @@
 * [2026-02-04] Updated guidelines for when to use CamelCase and PascalCase.
 * [2026-02-04] Custom error classes, data types, DTOs, and translations should be implemented where appropriate.
 * [2026-02-04] Officially defined database structure.
+* [2026-02-04] Supabase is replaced by Neon.
