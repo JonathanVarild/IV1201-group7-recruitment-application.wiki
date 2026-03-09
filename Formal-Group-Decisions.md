@@ -58,9 +58,7 @@
 ```
 
 ## Database Structure
-<img src="https://github.com/user-attachments/assets/6dd23c41-3f0c-4d00-a130-a443b0e5f383" width="100%" />
-
-
+<img src="https://github.com/user-attachments/assets/26d4ccfe-fb73-4ab8-8d1f-a844e63fc9cb" width="100%" />
 
 ## Information & Management
 * Github Repository for version control and collaboration.
@@ -175,3 +173,4 @@
 * [2026-02-04] Custom error classes, data types, DTOs, and translations should be implemented where appropriate.
 * [2026-02-04] Officially defined database structure.
 * [2026-02-04] Supabase is replaced by Neon.
+* [2026-03-09] Updated database schema.
