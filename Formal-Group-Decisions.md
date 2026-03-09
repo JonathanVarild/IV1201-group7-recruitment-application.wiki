@@ -93,6 +93,8 @@
 * Front-end tasks are not considered complete until relevant acceptance tests are implemented.
 * Back-end and front-end tasks are not considered complete until relevant unit tests are implemented.
 * Custom error classes, data types, DTOs, and translations should be implemented where appropriate.
+* Always add new environment variables to .env.example and never commit any secrets.
+* DB clients must always be released after use.
 
 ## Misc
 * Architecture will be monolithic.
@@ -174,3 +176,5 @@
 * [2026-02-04] Officially defined database structure.
 * [2026-02-04] Supabase is replaced by Neon.
 * [2026-03-09] Updated database schema.
+* [2026-03-09] Always add new environment variables to .env.example and never commit any secrets.
+* [2026-03-09] DB clients must always be released after use.
