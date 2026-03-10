@@ -28,7 +28,7 @@
 .
 ├── app
 │   ├── [locale]
-│   │   ├── All pages.
+│   │   └── All pages.
 │   └── api
 │       └── All API endpoints.
 ├── components
@@ -47,6 +47,10 @@
 │   └── Custom helper functions, etc.
 ├── messages
 │   └── Translation files.
+├── migration
+│   └── Files related to database migration.
+├── public
+│   └── Static files such as images, etc.
 ├── server
 │   └── services
 │       └── Services for API endpoints.
@@ -178,3 +182,4 @@
 * [2026-03-09] Updated database schema.
 * [2026-03-09] Always add new environment variables to .env.example and never commit any secrets.
 * [2026-03-09] DB clients must always be released after use.
+* [2026-03-09] Updated Project Folder Structure
